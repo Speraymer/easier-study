@@ -1,0 +1,4 @@
+interface:
+  display_name: "Easier Study 逐页讲课"
+  short_description: "逐页读课件，用例子、图示、推导和变式讲透难点，支持聊天和 PDF"
+  default_prompt: "用 $easier-study 带我逐页学习这份材料，先让我选择聊天或 PDF。"
