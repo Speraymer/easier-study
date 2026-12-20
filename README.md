@@ -1,8 +1,8 @@
 # easier-study
 
-**当前版本 v1.0.0**　｜　[单文件下载](https://github.com/Speraymer/easier-study/releases/latest/download/SKILL.md)　｜　[MIT 许可](LICENSE)
+**当前版本 v1.0.1**　｜　[单文件下载](https://github.com/Speraymer/easier-study/releases/latest/download/SKILL.md)　｜　[MIT 许可](LICENSE)
 
-把课件讲成一对一辅导。先让你猜结果，再带你看图、追踪代码、算出中间值，最后换个条件试试。每次新调用先选择聊天或 PDF。同一节课继续追问时不用反复选择。
+把课件讲成一对一辅导。简单问题直接讲清原因。遇到难点，带你看图、追踪代码、逐步推导，再换个条件练习。每次新调用先选择聊天或 PDF。同一节课继续追问时不用反复选择。
 
 ## 安装与分享
 
